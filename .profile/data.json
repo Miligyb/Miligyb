@@ -1,5 +1,5 @@
 {
- "key": "dc80a538",
+ "key": "ac4db279",
  "stars": 0,
  "contributions": 33,
  "repos": 6,
@@ -106,9 +106,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
